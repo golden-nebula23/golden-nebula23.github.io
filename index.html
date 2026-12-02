@@ -1,0 +1,1648 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>寸止大赛_反差大赛校园大赛双马尾_原创视频官方平台</title>
+<meta name="description" content="寸止大赛官方网站，聚焦反差大赛、校园大赛与双马尾主题的原创视频内容社区，汇聚优质创作者与精品高清影像，打造值得信赖的视频品牌平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23191b2e'/%3E%3Cpath d='M26 20l20 12-20 12z' fill='%23ff4d6d'/%3E%3Ccircle cx='16' cy='20' r='5' fill='%23ffd166'/%3E%3Ccircle cx='16' cy='44' r='5' fill='%2306d6a0'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#121420;
+  --ink-2:#2a2d44;
+  --muted:#5d6178;
+  --line:#e3e5ef;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#ff3860;
+  --brand-dark:#d81e45;
+  --accent:#5b4bff;
+  --mint:#06d6a0;
+  --amber:#ffc247;
+  --shadow:0 10px 30px rgba(20,22,40,.08);
+  --radius:16px;
+  --header-h:118px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header-h)}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== 吸顶公告条 + 页头 ===== */
+.sticky-zone{position:sticky;top:0;z-index:100;box-shadow:0 6px 24px rgba(18,20,32,.06)}
+.announce{
+  background:linear-gradient(90deg,#191b2e,#2a2d44 60%,#3a2b52);
+  color:#fff;font-size:13.5px;letter-spacing:.2px;overflow:hidden;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;min-height:38px;padding-top:6px;padding-bottom:6px}
+.announce .badge{
+  flex:none;background:var(--brand);color:#fff;font-size:11.5px;font-weight:700;
+  padding:2px 8px;border-radius:999px;letter-spacing:1px;
+}
+.announce-track{flex:1;overflow:hidden;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.announce-track span{display:inline-block;padding-right:56px;animation:marquee 26s linear infinite}
+.announce-track span b{color:var(--amber)}
+.announce-close{flex:none;color:#c8cbe0;font-size:11.5px;border:1px solid rgba(255,255,255,.25);padding:1px 8px;border-radius:999px}
+.announce-close:hover{color:#fff;border-color:#fff}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.header{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;gap:18px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--ink),var(--accent));display:grid;place-items:center}
+.logo-mark svg{width:20px;height:20px}
+.logo-txt strong{display:block;font-size:17px;letter-spacing:.5px;line-height:1.2}
+.logo-txt small{font-size:11px;color:var(--muted);letter-spacing:2px}
+.nav{display:flex;align-items:center;gap:4px;margin-left:8px;flex-wrap:wrap}
+.nav a{font-size:14.5px;color:var(--ink-2);padding:8px 11px;border-radius:9px;transition:.2s}
+.nav a:hover{background:#f0f1f8;color:var(--brand-dark)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{position:relative;display:flex;align-items:center}
+.search input{
+  width:220px;height:38px;border-radius:999px;border:1px solid var(--line);background:#f6f7fb;
+  padding:0 40px 0 16px;font-size:13.5px;color:var(--ink);outline:none;transition:.25s;
+}
+.search input:focus{width:270px;border-color:var(--brand);background:#fff;box-shadow:0 0 0 4px rgba(255,56,96,.1)}
+.search button{position:absolute;right:4px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--ink)}
+.search button:hover{background:var(--brand)}
+.search-hint{
+  position:absolute;top:46px;right:0;width:300px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:8px;display:none;font-size:13px;z-index:50;
+}
+.search-hint.show{display:block}
+.search-hint p{color:var(--muted);padding:6px 10px;font-size:12px}
+.search-hint a{display:block;padding:7px 10px;border-radius:8px}
+.search-hint a:hover{background:#f4f5fb;color:var(--brand-dark)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  height:40px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:600;transition:.2s;white-space:nowrap;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(255,56,96,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--ink);color:var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--accent)}
+.burger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);place-items:center;background:#fff}
+.burger span{display:block;width:17px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:17px;height:2px;background:var(--ink)}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+.mobile-nav{display:none;border-bottom:1px solid var(--line);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:12px 22px;font-size:15px;border-bottom:1px solid #f2f3f9}
+.mobile-nav a:hover{background:#f8f9fd;color:var(--brand-dark)}
+
+/* ===== 首屏：全幅主视觉背景 + 浮动文字 ===== */
+.hero{position:relative;overflow:hidden;background:#0e1020}
+.hero-art{position:absolute;inset:0}
+.hero-art svg{width:100%;height:100%;object-fit:cover}
+.hero-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,10,22,.94) 0%,rgba(9,10,22,.78) 46%,rgba(9,10,22,.3) 100%)}
+.hero .wrap{position:relative;padding-top:64px;padding-bottom:64px}
+.hero-inner{max-width:660px;color:#fff}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:2px;color:#ffe3ea;border:1px solid rgba(255,255,255,.28);padding:5px 14px;border-radius:999px;backdrop-filter:blur(4px)}
+.kicker i{width:6px;height:6px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(255,56,96,.25)}
+.hero h1{margin-top:22px;font-size:clamp(30px,5vw,52px);line-height:1.22;letter-spacing:1px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero-sub{margin-top:18px;font-size:15.5px;color:#d6d8e8;max-width:600px}
+.hero-desc{margin-top:16px;font-size:14px;color:#b7bad0;line-height:1.85;max-width:620px}
+.hero-actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.hero-stats{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:620px}
+.hstat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;backdrop-filter:blur(8px)}
+.hstat b{display:block;font-size:24px;font-weight:800;color:#fff;letter-spacing:.5px}
+.hstat span{font-size:12px;color:#a9adc6}
+.hero-tags{margin-top:26px;display:flex;gap:8px;flex-wrap:wrap}
+.hero-tags span{font-size:12px;color:#c9cce0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:4px 11px;border-radius:999px}
+
+/* ===== 通用 section ===== */
+section{padding:64px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(22px,3vw,30px);letter-spacing:.5px;line-height:1.3}
+.sec-head h2 span{color:var(--brand)}
+.sec-head p{color:var(--muted);font-size:14px;max-width:520px;margin-top:6px}
+.sec-note{font-size:12.5px;color:var(--muted);border-left:3px solid var(--amber);padding-left:10px;line-height:1.6}
+h3{font-size:17px;line-height:1.45;letter-spacing:.2px}
+.divider{height:1px;background:var(--line);margin:0}
+
+/* 解析/品牌故事 */
+.analysis{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.analysis h2{font-size:clamp(22px,3vw,30px);margin-bottom:8px}
+.analysis-lead{color:var(--muted);font-size:14.5px;margin-bottom:20px}
+.analysis article h3{font-size:16.5px;margin:22px 0 8px;padding-left:12px;border-left:4px solid var(--brand);line-height:1.4}
+.analysis article p{font-size:14.5px;color:#3a3d52;margin-bottom:10px;text-align:justify}
+.pullquote{
+  margin-top:24px;background:linear-gradient(135deg,#fff5f7,#f3f1ff);border:1px solid #ffe0e7;
+  border-radius:var(--radius);padding:20px 22px;font-size:14.5px;color:#3d2a38;
+}
+.pullquote b{color:var(--brand-dark)}
+.analysis-side{display:grid;gap:16px;align-content:start}
+.side-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.side-card h4{font-size:14px;letter-spacing:1px;color:var(--muted);font-weight:600;margin-bottom:12px}
+.side-card ul li{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.side-card ul li:last-child{border-bottom:none}
+.side-card ul li b{color:var(--brand-dark)}
+.bar{height:7px;border-radius:99px;background:#e8eaf4;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--accent))}
+
+/* 焦点内容（大幅+列表） */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.cover{position:relative;aspect-ratio:16/9;overflow:hidden}
+.cover svg{width:100%;height:100%}
+.cover .play{
+  position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,transparent 40%,rgba(10,11,22,.5));
+}
+.cover .play i{
+  width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;
+  color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.3);transition:.2s;
+}
+.focus-main:hover .cover .play i{transform:scale(1.08);background:var(--brand);color:#fff}
+.cover .tags{position:absolute;left:14px;top:14px;display:flex;gap:6px;flex-wrap:wrap}
+.cover .tags span{font-size:11.5px;background:rgba(10,11,22,.72);color:#fff;padding:3px 9px;border-radius:999px;backdrop-filter:blur(4px)}
+.cover .dur{position:absolute;right:12px;bottom:12px;font-size:11.5px;background:rgba(10,11,22,.75);color:#fff;padding:2px 8px;border-radius:6px}
+.focus-body{padding:20px 22px 22px}
+.focus-body h3{font-size:20px;margin-bottom:8px}
+.focus-body p{font-size:14px;color:var(--muted)}
+.meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--muted)}
+.meta .who{display:flex;align-items:center;gap:7px}
+.ava{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:11.5px;font-weight:700;color:#fff;flex:none}
+.focus-list{display:grid;gap:14px;align-content:start}
+.flist-item{
+  display:grid;grid-template-columns:minmax(0,1fr) 108px;gap:14px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;transition:.2s;
+}
+.flist-item:hover{transform:translateX(4px);border-color:#f0b7c4;box-shadow:var(--shadow)}
+.flist-item h3{font-size:15.5px;margin-bottom:5px}
+.flist-item p{font-size:12.8px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.flist-thumb{height:66px;border-radius:10px;overflow:hidden}
+.flist-thumb svg{width:100%;height:100%}
+.chip{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;background:#f0f1f8;color:var(--ink-2);margin:5px 5px 0 0}
+.chip-red{background:#ffe9ee;color:var(--brand-dark)}
+.chip-blue{background:#eae9ff;color:#4436c9}
+.chip-green{background:#e2faf1;color:#047551}
+
+/* 视频流：三列卡片 */
+.video-sec{background:linear-gradient(180deg,#fbfbfe,#f3f4fa)}
+.video-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filter-btn{font-size:13px;padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:.2s}
+.filter-btn.active,.filter-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vcard{
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.vcard:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(20,22,40,.12);border-color:#e6d5dc}
+.vcard .cover{aspect-ratio:16/9}
+.vcard-body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.vcard-body h3{font-size:16px;line-height:1.45}
+.vcard-body p{font-size:13px;color:var(--muted);flex:1}
+.vcard-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted)}
+.actions{display:flex;gap:6px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--muted);
+  padding:4px 8px;border-radius:999px;border:1px solid transparent;transition:.18s;
+}
+.icon-btn:hover{background:#f5f6fc;color:var(--brand-dark)}
+.icon-btn.on{color:var(--brand);background:#ffeef2}
+.icon-btn.on svg{fill:currentColor}
+
+/* 专题企划 */
+.topic-sec{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.topic-grid{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.topic{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;border:1px solid var(--line);border-radius:18px;padding:20px;background:linear-gradient(180deg,#fff,#fbfbfe);transition:.2s}
+.topic:hover{box-shadow:var(--shadow);border-color:#ded4f2}
+.topic-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.topic h3{font-size:17.5px}
+.status{font-size:11.5px;padding:2px 10px;border-radius:999px;white-space:nowrap;flex:none}
+.s-live{background:#ffe9ee;color:var(--brand-dark)}
+.s-soon{background:#fff4dd;color:#8a5a00}
+.s-open{background:#e2faf1;color:#047551}
+.topic>p{font-size:13.5px;color:var(--muted)}
+.topic ol{counter-reset:t;display:grid;gap:8px}
+.topic ol li{
+  counter-increment:t;font-size:13.5px;color:var(--ink-2);display:flex;gap:10px;padding:8px 10px;
+  background:#f7f8fd;border-radius:10px;line-height:1.5;
+}
+.topic ol li::before{
+  content:counter(t,decimal-leading-zero);font-size:11px;font-weight:700;color:var(--brand);
+  background:#fff;border:1px solid #ffd7e1;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;flex:none;
+}
+
+/* 作者矩阵：双列简介 */
+.author-sec{background:linear-gradient(160deg,#f8f6ff,#f2f8f7)}
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author{
+  display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;transition:.22s;
+}
+.author:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.ava-lg{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff;flex:none}
+.author-info{min-width:0;display:flex;flex-direction:column;gap:6px}
+.author-info h3{font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-info h3 small{font-size:11px;font-weight:500;color:#fff;background:var(--accent);padding:1px 7px;border-radius:999px}
+.author-info p{font-size:13px;color:var(--muted);line-height:1.65}
+.author-stats{display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:2px;flex-wrap:wrap}
+.author-stats b{color:var(--ink);font-size:13px}
+.author-more{align-self:flex-start;font-size:12.5px;color:var(--brand-dark);border-bottom:1px dashed var(--brand);margin-top:4px}
+
+/* 评论：引用摘录 + 双列 */
+.comment-sec{background:#fff;border-top:1px solid var(--line)}
+.score-band{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:26px;align-items:center;
+  background:linear-gradient(120deg,#191b2e,#2b2148);color:#fff;border-radius:20px;padding:24px 26px;margin-bottom:24px;
+}
+.score-big{text-align:center}
+.score-big b{display:block;font-size:44px;line-height:1;color:var(--amber);letter-spacing:1px}
+.score-big span{font-size:12px;color:#a9adc6;letter-spacing:1px}
+.score-lines{display:grid;gap:9px;font-size:12.5px}
+.score-line{display:grid;grid-template-columns:84px minmax(0,1fr) 34px;align-items:center;gap:10px;color:#c9cce0}
+.score-line .bar{background:rgba(255,255,255,.14);margin:0}
+.score-line .bar i{background:linear-gradient(90deg,var(--amber),var(--brand))}
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmt{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;transition:.2s}
+.cmt.quote{background:linear-gradient(140deg,#fff7f9,#f4f2ff);border-color:#f1dfe8}
+.cmt:hover{box-shadow:var(--shadow)}
+.cmt-top{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
+.cmt-top b{color:var(--ink);font-size:13.5px}
+.cmt-top .stars{margin-left:auto;color:var(--amber);letter-spacing:1px;font-size:12px}
+.cmt p{font-size:13.5px;color:#3a3d52;line-height:1.7}
+.cmt .src{font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:auto}
+
+/* 数据榜单 */
+.rank-sec{background:linear-gradient(180deg,#f3f4fa,#fbfbfe)}
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rank-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.rank-card h3{font-size:15.5px;display:flex;align-items:center;gap:8px}
+.rank-card h3 i{width:8px;height:8px;border-radius:50%;background:var(--brand)}
+.rank-card:nth-child(2) h3 i{background:var(--mint)}
+.rank-card:nth-child(3) h3 i{background:var(--accent)}
+.rank-list li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.rank-list li:last-child{border-bottom:none}
+.rank-list .no{font-size:12px;font-weight:800;color:#b3b6cc}
+.rank-list li:nth-child(-n+3) .no{color:var(--brand)}
+.rank-list .val{font-size:12px;color:var(--muted)}
+.rank-list .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* 辅助区：动态 + 合作 + FAQ */
+.aux-sec{background:#fff;border-top:1px solid var(--line)}
+.aux-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px}
+.panel{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fff}
+.panel-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.panel-title h3{font-size:16.5px}
+.panel-title span{font-size:12px;color:var(--muted)}
+.timeline{display:grid;gap:0}
+.tl-item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding-bottom:18px;position:relative}
+.tl-item:last-child{padding-bottom:0}
+.tl-dot{width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid var(--brand);margin-top:6px;z-index:1}
+.tl-item:not(:last-child)::before{content:"";position:absolute;left:5px;top:12px;bottom:0;width:1px;background:var(--line)}
+.tl-item h4{font-size:14.5px;margin-bottom:3px}
+.tl-item time{font-size:11.5px;color:var(--brand-dark);letter-spacing:.5px}
+.tl-item p{font-size:13px;color:var(--muted)}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.partner{display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:13px;transition:.2s}
+.partner:hover{border-color:#d6d9ea;transform:translateY(-2px)}
+.partner i{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;fon-size:13px;font-weight:800;color:#fff;font-size:12.5px;flex:none}
+.faq{display:grid;gap:10px;margin-top:28px}
+.faq details{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:0 16px;transition:.2s}
+.faq details[open]{background:#fff;box-shadow:var(--shadow);border-color:#f0d3dc}
+.faq summary{list-style:none;cursor:pointer;padding:14px 26px 14px 0;font-size:14.5px;font-weight:600;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:12px;color:var(--brand);font-size:19px;font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:13.5px;color:var(--muted);padding:0 0 16px;line-height:1.75}
+
+/* CTA 投稿 */
+.cta-band{
+  margin-top:34px;background:linear-gradient(120deg,#ff3860,#a13bff 70%,#5b4bff);border-radius:22px;
+  padding:34px 30px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;
+  box-shadow:0 18px 40px rgba(110,60,200,.24);
+}
+.cta-band h3{font-size:22px;letter-spacing:.5px}
+.cta-band p{font-size:13.5px;color:#f1e6ff;max-width:520px;margin-top:6px}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-band .btn-primary:hover{background:#ffe9ee;color:var(--brand-dark)}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24);border-color:#fff;color:#fff}
+
+/* 页脚 */
+footer{background:#0e1020;color:#b9bcd2;padding:54px 0 0;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px;padding-bottom:38px}
+.foot-brand .logo-txt strong{color:#fff}
+.foot-brand .logo-txt small{color:#8d91ab}
+.foot-brand p{font-size:13px;margin-top:14px;line-height:1.8;color:#9296b0;max-width:340px}
+.foot-col h4{color:#fff;font-size:14px;margin-bottom:14px;letter-spacing:.5px}
+.foot-col a,.foot-col span{display:block;font-size:13px;color:#9296b0;padding:5px 0;transition:.2s}
+.foot-col a:hover{color:var(--amber)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px 0 26px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#7f839c}
+.foot-bottom .fl{display:flex;gap:16px;flex-wrap:wrap}
+.foot-bottom a:hover{color:#fff}
+
+/* Modal / Toast */
+.modal{position:fixed;inset:0;background:rgba(10,11,22,.55);display:none;place-items:center;padding:20px;z-index:200;backdrop-filter:blur(3px)}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal-box h3{font-size:19px;margin-bottom:6px}
+.modal-box .m-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.field{display:grid;gap:6px;margin-bottom:12px;font-size:13px}
+.field label{font-weight:600;color:var(--ink-2)}
+.field input,.field textarea,.field select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13.5px;font-family:inherit;
+  outline:none;transition:.2s;background:#fbfbfe;color:var(--ink);
+}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand);background:#fff;box-shadow:0 0 0 4px rgba(255,56,96,.08)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  font-size:13.5px;padding:11px 20px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:300;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(18,20,32,.3);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand);transform:translateY(-3px)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .nav{display:none}
+  .burger{display:grid}
+  .search input{width:150px}
+  .search input:focus{width:190px}
+  .focus-grid,.analysis-grid,.aux-grid{grid-template-columns:minmax(0,1fr)}
+  .video-grid,.rank-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  :root{--header-h:104px}
+  .header .wrap{min-height:62px;gap:10px}
+  .header-tools .btn{display:none}
+  .search input{width:120px}
+  .search input:focus{width:150px}
+  .hero .wrap{padding-top:44px;padding-bottom:46px}
+  .hero-stats{grid-template-columns:minmax(0,1fr)}
+  .hero-veil{background:linear-gradient(180deg,rgba(9,10,22,.86),rgba(9,10,22,.82))}
+  section{padding:46px 0}
+  .video-grid,.rank-grid,.topic-grid,.author-grid,.comment-grid,.partners,.foot-grid{grid-template-columns:minmax(0,1fr)}
+  .score-band{grid-template-columns:minmax(0,1fr);text-align:center}
+  .author{flex-direction:column}
+  .cta-band{padding:24px 20px}
+  .flist-item{grid-template-columns:minmax(0,1fr);gap:10px}
+  .flist-thumb{height:110px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== S1 公告条 + 页头（吸顶） ===== -->
+<div class="sticky-zone">
+  <div class="announce" id="announceBar">
+    <div class="wrap">
+      <span class="badge">官方发布</span>
+      <div class="announce-track">
+        <span>
+          【寸止大赛】第 7 季反差大赛报名已开启，投稿截止 12 月 18 日 24:00 &nbsp;·&nbsp; <b>双马尾校园大赛</b> 专题页上线，首批 46 条精品内容可看 &nbsp;·&nbsp; 官方发布「创作者成长计划」第 3 期，报名通道同步开放 &nbsp;·&nbsp; 12 月 5 日进行「反差点怎么拍」直播答疑 &nbsp;·&nbsp;
+          【寸止大赛】第 7 季反差大赛报名已开启，投稿截止 12 月 18 日 24:00 &nbsp;·&nbsp; <b>双马尾校园大赛</b> 专题页上线，首批 46 条精品内容可看 &nbsp;·&nbsp; 官方发布「创作者成长计划」第 3 期，报名通道同步开放 &nbsp;·&nbsp; 12 月 5 日进行「反差点怎么拍」直播答疑 &nbsp;·&nbsp;
+        </span>
+      </div>
+      <button class="announce-close" id="announceClose" aria-label="收起公告">收起</button>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="寸止大赛官方网站首页">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#ff4d6d"/></svg>
+        </span>
+        <span class="logo-txt">
+          <strong>寸止大赛</strong>
+          <small>OFFICIAL VIDEO</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#analysis">品牌解析</a>
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">视频流</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#comments">口碑</a>
+        <a href="#aux">动态与帮助</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search" id="searchBox">
+          <input type="search" id="searchInput" placeholder="搜索反差大赛、双马尾…" aria-label="站内搜索">
+          <button id="searchBtn" aria-label="搜索">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          </button>
+          <div class="search-hint" id="searchHint"></div>
+        </div>
+        <button class="btn btn-primary" id="submitTop">投稿参赛</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <a href="#analysis">品牌解析</a>
+    <a href="#focus">焦点内容</a>
+    <a href="#videos">视频流</a>
+    <a href="#topics">专题企划</a>
+    <a href="#authors">创作者</a>
+    <a href="#comments">口碑</a>
+    <a href="#rank">数据榜单</a>
+    <a href="#aux">企业动态与 FAQ</a>
+  </nav>
+</div>
+
+<main id="top">
+
+<!-- ===== S2 品牌首屏：全幅主视觉背景 + 浮动文字 ===== -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" role="img" aria-label="寸止大赛品牌主视觉：深色舞台上三组镜头与双马尾剪影">
+      <defs>
+        <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#1b1533"/><stop offset="52%" stop-color="#241a3d"/><stop offset="100%" stop-color="#3a1230"/>
+        </linearGradient>
+        <linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ff3860" stop-opacity=".85"/><stop offset="1" stop-color="#a13bff" stop-opacity=".1"/>
+        </linearGradient>
+        <radialGradient id="hglow" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffc247" stop-opacity=".55"/><stop offset="1" stop-color="#ffc247" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1440" height="720" fill="url(#hg1)"/>
+      <circle cx="1150" cy="180" r="260" fill="url(#hglow)"/>
+      <circle cx="1150" cy="180" r="92" fill="none" stroke="#ffc247" stroke-opacity=".5" stroke-width="1.5"/>
+      <circle cx="1150" cy="180" r="140" fill="none" stroke="#ffc247" stroke-opacity=".22" stroke-width="1.5"/>
+      <g opacity=".9">
+        <rect x="880" y="286" width="420" height="252" rx="20" fill="#0c0a16" fill-opacity=".5" stroke="#ffffff" stroke-opacity=".16"/>
+        <rect x="904" y="310" width="372" height="180" rx="12" fill="url(#hg2)" opacity=".55"/>
+        <path d="M904 310h372v180H904z" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="1"/>
+        <circle cx="1090" cy="400" r="30" fill="#ffffff" fill-opacity=".16"/>
+        <path d="M1080 385l24 15-24 15z" fill="#ffffff" fill-opacity=".92"/>
+        <rect x="904" y="504" width="152" height="8" rx="4" fill="#ffffff" fill-opacity=".3"/>
+        <rect x="904" y="522" width="96" height="6" rx="3" fill="#ffffff" fill-opacity=".18"/>
+      </g>
+      <g stroke="#ffffff" stroke-opacity=".14" stroke-width="1">
+        <path d="M0 560h1440M0 640h1440"/>
+        <path d="M240 0v720M520 0v720M760 0v720"/>
+      </g>
+      <g opacity=".92">
+        <ellipse cx="300" cy="470" rx="120" ry="16" fill="#000" fill-opacity=".3"/>
+        <path d="M300 300c30 0 52 22 52 52v58h-104v-58c0-30 22-52 52-52z" fill="#ff5f7e" fill-opacity=".8"/>
+        <circle cx="300" cy="268" r="34" fill="#ffc247" fill-opacity=".9"/>
+        <path d="M266 268c-20 0-30 16-16 30 8 8 22 6 22-6z" fill="#ffc247" fill-opacity=".9"/>
+        <path d="M334 268c20 0 30 16 16 30-8 8-22 6-22-6z" fill="#ffc247" fill-opacity=".9"/>
+        <path d="M252 400l-42 92h32l30-62M348 400l42 92h-32l-30-62" stroke="#ff5f7e" stroke-opacity=".7" stroke-width="10" fill="none" stroke-linecap="round"/>
+      </g>
+      <g opacity=".75">
+        <rect x="60" y="566" width="180" height="88" rx="10" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+        <rect x="76" y="586" width="80" height="7" rx="3.5" fill="#ff3860"/>
+        <rect x="76" y="604" width="140" height="5" rx="2.5" fill="#ffffff" fill-opacity=".26"/>
+        <rect x="76" y="618" width="112" height="5" rx="2.5" fill="#ffffff" fill-opacity=".18"/>
+        <rect x="76" y="632" width="126" height="5" rx="2.5" fill="#ffffff" fill-opacity=".12"/>
+      </g>
+    </svg>
+  </div>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="kicker"><i></i>官方网站 · 企业级视频品牌 · 持续运营</span>
+      <h1 id="heroTitle">寸止大赛<em>·</em>反差大赛<em>·</em>校园大赛<em>·</em>双马尾</h1>
+      <p class="hero-sub">一个把「反差」讲明白的原创视频平台，也是校园创作者与双马尾内容同好共同维护的社区。</p>
+      <p class="hero-desc">寸止大赛官方网站深耕短视频赛事与内容生态：以反差大赛、校园大赛、双马尾三大内容线为核心，为创作者提供报名、上传、投票、看片与成长的一站式体验。我们坚持原创、正版、高清的精品内容标准，用真实与温暖连接每一位观众。</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="heroSubmit">立即报名反差大赛</button>
+        <a class="btn btn-ghost" href="#videos">看精品内容</a>
+        <button class="btn btn-dark" id="heroShare">分享给同好</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b data-count="128600">0</b><span>站内原创作品数</span></div>
+        <div class="hstat"><b data-count="3260">0</b><span>认证创作者（人）</span></div>
+        <div class="hstat"><b data-count="98">0</b><span>内容好评率（%）</span></div>
+      </div>
+      <div class="hero-tags" aria-label="内容标签">
+        <span># 反差名场面</span>
+        <span># 双马尾日常</span>
+        <span># 校园记录</span>
+        <span># 反转脚本</span>
+        <span># 创作幕后</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 关键词解析 / 品牌深度解析（≥800字） ===== -->
+<section class="analysis" id="analysis" aria-labelledby="analysisTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="analysisTitle">关键词解析<span>：</span>寸止大赛如何把反差做成一门内容生意</h2>
+        <p>作为寸止大赛官方网站的内容说明，这一节完整解释「寸止大赛、反差大赛、校园大赛、双马尾」四组词的关系，以及平台对原创、正版与品质的坚持。</p>
+      </div>
+      <span class="sec-note">企业官网 · 内容生态说明 · 约 900 字</span>
+    </div>
+
+    <div class="analysis-grid">
+      <article class="reveal">
+        <h3>一、寸止大赛是什么：从一场赛事到一套内容标准</h3>
+        <p>「寸止」原本描述的是一种分寸感——在情绪与动作即将到达峰值时停住，把力量留在控制之中。寸止大赛把这种分寸感做成了赛事语言：选手不靠夸张的爆发取胜，而是靠「差一点就破功」的精确点打动观众。作为运营多年的视频品牌，我们把寸止大赛理解为三层含义：第一层是赛事规则，投稿需要在 15 秒到 3 分钟内完成一次完整的情绪起落；第二层是短视频内容的叙事方法，要求创作者在有限时长内完成铺垫、反转与收束；第三层是社区共识，观众在评论区讨论的是「哪一秒停得最好」，而不是单纯的猎奇。这三层叠加，让寸止大赛逐渐形成了官方发布、创作者投稿、用户投票的稳定循环，也让平台在垂直领域积累了可验证的口碑。</p>
+        <h3>二、反差大赛：把「意外」训练成可复用的创作方法</h3>
+        <p>反差大赛是寸止大赛体系里参与度最高的内容线。它的核心不是制造噪音，而是设计落差：画面落差（安静的开场突然切入高密度剪辑）、身份落差（温柔的语调配硬核的知识输出）、场景落差（教室、宿舍、天台与舞台之间的快速切换）。我们在评审标准里写得很清楚——反差必须服务于表达，不能只靠音效堆叠。因此每一季反差大赛都要求创作者提交 20 字以内的「反差点说明」，并在视频中保留可验证的原始素材。平台同时提供脚本模板、分镜建议与剪辑思路，帮助新人把一次性的灵感变成可重复的方法。第 7 季反差大赛在 11 月开放报名后，首周收到投稿 1800 余条，其中校园组占比过半，说明这套方法已经真正下沉到学生创作群体。</p>
+        <h3>三、校园大赛与双马尾：地域感、身份感与同好文化</h3>
+        <p>校园大赛是寸止大赛最有生命力的部分。学生创作者时间碎片化、设备不算专业，但他们最懂真实的生活细节：晚自习后的走廊、宿舍熄灯前的十分钟、食堂窗口的排队节奏。校园大赛把这些细节纳入选题池，设置「日常记录」「反转脚本」「宿舍改造」「校园探索」等方向，并允许以班级、社团为单位组队报名。双马尾则是另一条气质鲜明的内容线，它不是单一的外形标签，而是一种轻快、元气、带点反差感的表达方式：可以是一段双马尾造型的编发教程，也可以是「双马尾少女讲解高数」的知识科普。平台对这两类内容坚持同一个原则——尊重创作者与出镜者，禁止未经同意的偷拍与恶意剪辑，所有涉及他人的素材必须获得授权。正是这条底线，让寸止大赛的双马尾社区保持了长久的友好氛围。</p>
+        <h3>四、为什么是「官方网站」：企业责任与内容生态</h3>
+        <p>很多用户第一次搜到寸止大赛时，会问官网和普通视频平台有什么区别。我们的答案是企业级的内容治理能力：原创、正版、高清是硬性入库标准；每一条投稿都要经过人工与系统双重审核；涉及未成年人的内容必须打码或由监护人同意；比赛报名、上传、投票、公示、申诉在同一个系统内完成，结果可追溯。我们还持续运营创作者成长计划，提供剪辑课程、设备借用、流量扶持与商业对接，希望让「拍得好」和「活得下去」同时成立。对社会责任，我们的做法很具体：每季设立公益选题，鼓励创作者记录身边真实的人；对校园组设立反霸凌与隐私保护培训；对评论区实行分级管理与快速响应。寸止大赛不追求短期热度，我们更在意五年后回看这些内容，它们是否仍然值得被播放、被讨论、被信赖。</p>
+        <div class="pullquote">
+          <b>官方态度：</b>寸止大赛官方网站欢迎所有认真创作的人。我们不鼓励为反差而失真的表演，也不接受任何侵犯他人权益的素材。精品内容、正版高清、值得信赖——这是平台对每一位创作者与观众的承诺。
+        </div>
+      </article>
+
+      <aside class="analysis-side reveal">
+        <div class="side-card">
+          <h4>平台基础数据</h4>
+          <ul>
+            <li><span>原创作品累计</span><b>128,600+</b></li>
+            <li><span>认证创作者</span><b>3,260 人</b></li>
+            <li><span>反差大赛已办</span><b>7 季</b></li>
+            <li><span>校园大赛高校覆盖</span><b>218 所</b></li>
+            <li><span>内容好评率</span><b>98%</b></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h4>内容线占比</h4>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>反差大赛</span><b>42%</b></div>
+            <div class="bar"><i style="width:42%"></i></div>
+          </div>
+          <div style="margin-top:12px">
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>校园大赛</span><b>33%</b></div>
+            <div class="bar"><i style="width:33%"></i></div>
+          </div>
+          <div style="margin-top:12px">
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>双马尾</span><b>17%</b></div>
+            <div class="bar"><i style="width:17%"></i></div>
+          </div>
+          <div style="margin-top:12px">
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>其他原创</span><b>8%</b></div>
+            <div class="bar"><i style="width:8%"></i></div>
+          </div>
+        </div>
+        <div class="side-card">
+          <h4>入库四条底线</h4>
+          <ul>
+            <li><span>原创与授权</span><b>必备</b></li>
+            <li><span>画质 ≥ 1080P</span><b>高清</b></li>
+            <li><span>未成年人保护</span><b>强制</b></li>
+            <li><span>隐私与反霸凌培训</span><b>必修</b></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S3 焦点内容：大幅重点 + 文字列表 ===== -->
+<section id="focus" aria-labelledby="focusTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="focusTitle">焦点内容<span>｜</span>本周最值得看的四支片子</h2>
+        <p>由编辑部与社区投票共同选出，覆盖反差大赛、校园大赛与双马尾三条内容线，全部为站内原创、正版、高清内容。</p>
+      </div>
+      <span class="sec-note">焦点 · 4 项 · 编辑部推荐</span>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-main reveal">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="反差大赛参赛作品《安静开场到高密度剪辑的 12 秒》封面插画">
+            <defs>
+              <linearGradient id="fg1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ff3860"/><stop offset="1" stop-color="#5b4bff"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="#14101f"/>
+            <circle cx="500" cy="90" r="120" fill="#ff3860" fill-opacity=".22"/>
+            <circle cx="140" cy="280" r="110" fill="#5b4bff" fill-opacity=".22"/>
+            <rect x="52" y="70" width="230" height="220" rx="14" fill="#0a0812" stroke="#ffffff" stroke-opacity=".16"/>
+            <rect x="70" y="90" width="194" height="118" rx="8" fill="url(#fg1)" opacity=".8"/>
+            <rect x="70" y="220" width="120" height="8" rx="4" fill="#ffffff" fill-opacity=".38"/>
+            <rect x="70" y="238" width="86" height="6" rx="3" fill="#ffffff" fill-opacity=".2"/>
+            <rect x="70" y="254" width="150" height="6" rx="3" fill="#ffffff" fill-opacity=".14"/>
+            <g stroke="#ffc247" stroke-width="2" fill="none">
+              <path d="M320 180h44M342 166v28"/>
+            </g>
+            <rect x="386" y="60" width="200" height="240" rx="14" fill="#1c1730" stroke="#ffffff" stroke-opacity=".14"/>
+            <path d="M406 250l40-70 40 40 34-56 44 86z" fill="#ffc247" fill-opacity=".5"/>
+            <circle cx="470" cy="120" r="26" fill="#ffc247" fill-opacity=".8"/>
+            <rect x="406" y="272" width="140" height="6" rx="3" fill="#ffffff" fill-opacity=".24"/>
+          </svg>
+          <div class="tags"><span>反差大赛</span><span>第 7 季</span></div>
+          <div class="play"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></i></div>
+          <span class="dur">02:41</span>
+        </div>
+        <div class="focus-body">
+          <h3>《安静开场到高密度剪辑的 12 秒》：一条把「寸止」讲透的反差样本</h3>
+          <p>前 40 秒几乎是图书馆环境音，第 41 秒切进 12 秒高密度分镜，最后 3 秒又回到完全静止。作者把反差点做在时间轴而不是音效上，展示了反差大赛最被评审认可的一种方法论。</p>
+          <div class="meta">
+            <span class="who"><span class="ava" style="background:#ff3860">林</span>林照野</span>
+            <span>播放 32.6 万</span><span>点赞 2.4 万</span><span>收藏 8,920</span>
+          </div>
+          <div style="margin-top:6px">
+            <span class="chip chip-red"># 时间轴反差</span>
+            <span class="chip chip-blue"># 剪辑思路</span>
+            <span class="chip"># 第 7 季入围</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="focus-list reveal">
+        <article class="flist-item">
+          <div>
+            <h3>校园大赛｜《宿舍熄灯前的十分钟》：四人宿舍的生活切片</h3>
+            <p>没有脚本，只有手机固定机位。作者保留了真实的对话与笑声，用 3 分钟讲完一段集体生活。评论区最高赞是「这就是我的大学」。</p>
+            <div class="meta"><span class="who"><span class="ava" style="background:#5b4bff">周</span>周末不补觉</span><span>播放 18.2 万</span></div>
+          </div>
+          <div class="flist-thumb">
+            <svg viewBox="0 0 200 120" role="img" aria-label="校园大赛作品《宿舍熄灯前的十分钟》缩略图">
+              <rect width="200" height="120" fill="#101a2c"/>
+              <rect x="16" y="60" width="50" height="44" rx="6" fill="#1f3350"/>
+              <rect x="76" y="48" width="50" height="56" rx="6" fill="#26405f"/>
+              <rect x="136" y="64" width="48" height="40" rx="6" fill="#1b2c45"/>
+              <circle cx="160" cy="28" r="14" fill="#ffc247" fill-opacity=".85"/>
+              <rect x="16" y="18" width="60" height="6" rx="3" fill="#ffffff" fill-opacity=".25"/>
+            </svg>
+          </div>
+        </article>
+        <article class="flist-item">
+          <div>
+            <h3>双马尾｜《双马尾编发的三种日常扎法》：手把手 6 分钟教程</h3>
+            <p>从通勤低马尾到校园高双马尾，作者把每一步的橡皮筋位置、发量分配都拍清楚，附带失败案例与补救方法，被观众称为「手残党福音」。</p>
+            <div class="meta"><span class="who"><span class="ava" style="background:#06d6a0">麻</span>麻油小双</span><span>播放 26.4 万</span></div>
+          </div>
+          <div class="flist-thumb">
+            <svg viewBox="0 0 200 120" role="img" aria-label="双马尾编发教程视频缩略图">
+              <rect width="200" height="120" fill="#17e0b0" fill-opacity=".18"/>
+              <circle cx="100" cy="46" r="26" fill="#ffd9e2"/>
+              <path d="M74 40c-16 0-22 18-8 26 6 4 12 0 12-8z" fill="#ff8fab"/>
+              <path d="M126 40c16 0 22 18 8 26-6 4-12 0-12-8z" fill="#ff8fab"/>
+              <rect x="60" y="86" width="80" height="8" rx="4" fill="#ffffff" fill-opacity=".5"/>
+              <rect x="72" y="102" width="56" height="6" rx="3" fill="#ffffff" fill-opacity=".28"/>
+            </svg>
+          </div>
+        </article>
+        <article class="flist-item">
+          <div>
+            <h3>反差大赛｜《温柔的语调讲硬核知识》：知识区的反差实验</h3>
+            <p>作者用近乎耳语的声音讲解芯片制程，画面却是满屏电路图与数据表。声音与信息的错位让完播率提升到 71%。</p>
+            <div class="meta"><span class="who"><span class="ava" style="background:#ffc247;color:#3a2a00">程</span>程工不加班</span><span>播放 14.7 万</span></div>
+          </div>
+          <div class="flist-thumb">
+            <svg viewBox="0 0 200 120" role="img" aria-label="知识区反差实验作品缩略图">
+              <rect width="200" height="120" fill="#0d1420"/>
+              <g stroke="#4de2c0" stroke-width="1.4" opacity=".7" fill="none">
+                <path d="M20 30h40v30h30M20 90h50V60h30M120 30h50v20h-20v30h30"/>
+              </g>
+              <circle cx="20" cy="30" r="3.4" fill="#4de2c0"/>
+              <circle cx="20" cy="90" r="3.4" fill="#4de2c0"/>
+              <circle cx="170" cy="80" r="3.4" fill="#4de2c0"/>
+              <rect x="24" y="104" width="90" height="5" rx="2.5" fill="#ffffff" fill-opacity=".22"/>
+            </svg>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 视频流：三列卡片（可筛选） ===== -->
+<section class="video-sec" id="videos" aria-labelledby="videoTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="videoTitle">精品内容<span>｜</span>六支值得加入收藏的视频</h2>
+        <p>按内容线筛选，点开即可看到标签、作者与数据。所有条目均为寸止大赛平台内原创发布，支持高清播放与收藏。</p>
+      </div>
+      <span class="sec-note">视频区 · 三列等高卡片 · 可筛选</span>
+    </div>
+
+    <div class="video-toolbar" id="videoToolbar">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="反差大赛">反差大赛</button>
+      <button class="filter-btn" data-filter="校园大赛">校园大赛</button>
+      <button class="filter-btn" data-filter="双马尾">双马尾</button>
+      <button class="filter-btn" data-filter="幕后">创作幕后</button>
+    </div>
+
+    <div class="video-grid" id="videoGrid">
+      <article class="vcard reveal" data-tag="反差大赛">
+        <div class="cover">
+          <svg viewBox="0 0 480 270" role="img" aria-label="反差大赛作品《一秒切换：从社恐到主持人》封面">
+            <rect width="480" height="270" fill="#1a1226"/>
+            <rect x="30" y="34" width="180" height="202" rx="12" fill="#2a1a3d" stroke="#ff3860" stroke-opacity=".5"/>
+            <circle cx="120" cy="110" r="30" fill="#ff8fab"/>
+            <rect x="92" y="150" width="56" height="60" rx="8" fill="#ff8fab" fill-opacity=".5"/>
+            <rect x="258" y="34" width="192" height="202" rx="12" fill="#0e1a2c" stroke="#5b4bff" stroke-opacity=".6"/>
+            <circle cx="354" cy="104" r="30" fill="#ffc247"/>
+            <path d="M320 148h68v58h-68z" fill="#ffc247" fill-opacity=".45"/>
+            <path d="M244 134l10-10 10 10v14h-20z" fill="#ffffff" fill-opacity=".6"/>
+          </svg>
+          <div class="tags"><span>反差大赛</span></div>
+          <span class="dur">01:58</span>
+        </div>
+        <div class="vcard-body">
+          <h3>《一秒切换：从社恐到主持人》</h3>
+          <p>同一件衣服、同一个房间，作者用三镜完成身份反差。难点在过渡帧的呼吸节奏，评论区有人逐帧分析了 27 次。</p>
+          <div><span class="chip chip-red"># 身份反差</span><span class="chip"># 三镜切换</span></div>
+          <div class="vcard-foot">
+            <span class="who"><span class="ava" style="background:#ff3860">苏</span>苏打气泡</span>
+            <span class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.5-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.5-7 9-7 9z"/></svg><i>1.8万</i></button>
+              <button class="icon-btn fav-btn" aria-label="收藏"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard reveal" data-tag="校园大赛">
+        <div class="cover">
+          <svg viewBox="0 0 480 270" role="img" aria-label="校园大赛作品《天台风很大，我把台词念完了》封面">
+            <rect width="480" height="270" fill="#0f1d33"/>
+            <circle cx="380" cy="60" r="46" fill="#ffd9e2" fill-opacity=".32"/>
+            <rect x="0" y="196" width="480" height="74" fill="#16294a"/>
+            <rect x="34" y="150" width="70" height="46" rx="4" fill="#1f3a62"/>
+            <rect x="118" y="130" width="54" height="66" rx="4" fill="#24466f"/>
+            <path d="M212 196c0-22 18-40 40-40s40 18 40 40" fill="#ff8fab" fill-opacity=".8"/>
+            <circle cx="252" cy="140" r="18" fill="#ffd9e2"/>
+            <g stroke="#ffffff" stroke-opacity=".3" stroke-width="2" fill="none">
+              <path d="M40 96c40-18 80 18 120 0s80 18 120 0"/>
+            </g>
+            <rect x="330" y="150" width="110" height="8" rx="4" fill="#ffffff" fill-opacity=".24"/>
+            <rect x="330" y="168" width="76" height="6" rx="3" fill="#ffffff" fill-opacity=".16"/>
+          </svg>
+          <div class="tags"><span>校园大赛</span></div>
+          <span class="dur">03:24</span>
+        </div>
+        <div class="vcard-body">
+          <h3>《天台风很大，我把台词念完了》</h3>
+          <p>校园大赛里少见的完整叙事：一个不敢当众说话的学生，在天台练习台词。风声没消掉，但反而成了最好的环境音。</p>
+          <div><span class="chip chip-blue"># 校园记录</span><span class="chip"># 独白练习</span></div>
+          <div class="vcard-foot">
+            <span class="who"><span class="ava" style="background:#5b4bff">顾</span>顾言不困</span>
+            <span class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.5-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.5-7 9-7 9z"/></svg><i>9,640</i></button>
+              <button class="icon-btn fav-btn" aria-label="收藏"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard reveal" data-tag="双马尾">
+        <div class="cover">
+          <svg viewBox="0 0 480 270" role="img" aria-label="双马尾内容《双马尾少女的双语日记》封面">
+            <rect width="480" height="270" fill="#fff4f8"/>
+            <circle cx="240" cy="96" r="52" fill="#ffd9e2"/>
+            <path d="M188 86c-30 0-40 34-14 50 11 7 22 0 22-15z" fill="#ff8fab"/>
+            <path d="M292 86c30 0 40 34 14 50-11 7-22 0-22-15z" fill="#ff8fab"/>
+            <circle cx="222" cy="94" r="5" fill="#3a2a38"/>
+            <circle cx="258" cy="94" r="5" fill="#3a2a38"/>
+            <path d="M228 112c8 7 16 7 24 0" stroke="#3a2a38" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <rect x="70" y="186" width="150" height="9" rx="4.5" fill="#ff3860" fill-opacity=".55"/>
+            <rect x="70" y="208" width="220" height="7" rx="3.5" fill="#3a2a38" fill-opacity=".22"/>
+            <rect x="70" y="228" width="180" height="7" rx="3.5" fill="#3a2a38" fill-opacity=".14"/>
+            <circle cx="392" cy="206" r="34" fill="#5b4bff" fill-opacity=".16"/>
+          </svg>
+          <div class="tags"><span>双马尾</span></div>
+          <span class="dur">04:12</span>
+        </div>
+        <div class="vcard-body">
+          <h3>《双马尾少女的双语日记》</h3>
+          <p>用双马尾造型做视觉记忆点，内容是每天三句双语日记。作者把发音口型拍得很近，被不少学生当作口语跟读素材。</p>
+          <div><span class="chip chip-green"># 知识科普</span><span class="chip"># 双语日记</span></div>
+          <div class="vcard-foot">
+            <span class="who"><span class="ava" style="background:#06d6a0">柚</span>柚子双马尾</span>
+            <span class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.5-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.5-7 9-7 9z"/></svg><i>2.1万</i></button>
+              <button class="icon-btn fav-btn" aria-label="收藏"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard reveal" data-tag="幕后">
+        <div class="cover">
+          <svg viewBox="0 0 480 270" role="img" aria-label="创作幕后视频《一条反差片的 14 次重拍》封面">
+            <rect width="480" height="270" fill="#141824"/>
+            <rect x="40" y="40" width="140" height="90" rx="8" fill="#20263a"/>
+            <rect x="56" y="56" width="108" height="58" rx="4" fill="#3a4460"/>
+            <rect x="200" y="40" width="140" height="90" rx="8" fill="#20263a"/>
+            <rect x="216" y="56" width="108" height="58" rx="4" fill="#ff3860" fill-opacity=".4"/>
+            <rect x="360" y="40" width="80" height="90" rx="8" fill="#20263a"/>
+            <rect x="40" y="150" width="400" height="8" rx="4" fill="#ffffff" fill-opacity=".18"/>
+            <g fill="#ffc247">
+              <rect x="40" y="176" width="26" height="26" rx="4"/>
+              <rect x="76" y="176" width="26" height="26" rx="4" fill-opacity=".7"/>
+              <rect x="112" y="176" width="26" height="26" rx="4" fill-opacity=".5"/>
+              <rect x="148" y="176" width="26" height="26" rx="4" fill-opacity=".3"/>
+            </g>
+            <rect x="200" y="176" width="240" height="10" rx="5" fill="#ffffff" fill-opacity=".14"/>
+            <rect x="200" y="200" width="180" height="8" rx="4" fill="#ffffff" fill-opacity=".1"/>
+          </svg>
+          <div class="tags"><span>幕后</span></div>
+          <span class="dur">06:03</span>
+        </div>
+        <div class="vcard-body">
+          <h3>《一条反差片的 14 次重拍》</h3>
+          <p>从分镜表到失败素材，作者公开了全部 NG 片段。最有价值的是他对「反差点为什么要延后 0.8 秒」的解释。</p>
+          <div><span class="chip chip-red"># 创作幕后</span><span class="chip"># 分镜复盘</span></div>
+          <div class="vcard-foot">
+            <span class="who"><span class="ava" style="background:#ff3860">林</span>林照野</span>
+            <span class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.5-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.5-7 9-7 9z"/></svg><i>1.3万</i></button>
+              <button class="icon-btn fav-btn" aria-label="收藏"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard reveal" data-tag="校园大赛">
+        <div class="cover">
+          <svg viewBox="0 0 480 270" role="img" aria-label="校园大赛作品《食堂十二点：排队里的镜头语言》封面">
+            <rect width="480" height="270" fill="#fdf6e9"/>
+            <rect x="0" y="0" width="480" height="86" fill="#ffc247" fill-opacity=".35"/>
+            <rect x="40" y="120" width="400" height="16" rx="8" fill="#e0a91f" fill-opacity=".5"/>
+            <g fill="#3a2a38" fill-opacity=".6">
+              <circle cx="110" cy="196" r="20"/><rect x="92" y="216" width="36" height="42" rx="6"/>
+              <circle cx="188" cy="204" r="18"/><rect x="172" y="222" width="32" height="36" rx="6"/>
+              <circle cx="266" cy="196" r="20"/><rect x="248" y="216" width="36" height="42" rx="6"/>
+              <circle cx="344" cy="206" r="17"/><rect x="329" y="223" width="30" height="35" rx="6"/>
+            </g>
+            <rect x="40" y="270" width="400" height="0"/>
+            <rect x="396" y="120" width="30" height="16" rx="4" fill="#ff3860" fill-opacity=".7"/>
+          </svg>
+          <div class="tags"><span>校园大赛</span></div>
+          <span class="dur">02:15</span>
+        </div>
+        <div class="vcard-body">
+          <h3>《食堂十二点：排队里的镜头语言》</h3>
+          <p>作者用长焦压缩排队人群，把日常拍出了秩序感。评论区有人认出自己的宿舍楼，讨论从镜头转到了食堂菜单。</p>
+          <div><span class="chip chip-blue"># 日常记录</span><span class="chip"># 长焦构图</span></div>
+          <div class="vcard-foot">
+            <span class="who"><span class="ava" style="background:#ffc247;color:#3a2a00">周</span>周末不补觉</span>
+            <span class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.5-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.5-7 9-7 9z"/></svg><i>6,820</i></button>
+              <button class="icon-btn fav-btn" aria-label="收藏"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard reveal" data-tag="反差大赛">
+        <div class="cover">
+          <svg viewBox="0 0 480 270" role="img" aria-label="反差大赛作品《我妈以为我在练琴》封面">
+            <rect width="480" height="270" fill="#1b1430"/>
+            <rect x="60" y="60" width="160" height="150" rx="10" fill="#2c1f4a"/>
+            <g stroke="#ffc247" stroke-width="2.5" fill="none">
+              <path d="M84 80h16M84 100h16M84 120h16M84 140h16M84 160h16"/>
+            </g>
+            <rect x="120" y="80" width="80" height="6" rx="3" fill="#ffffff" fill-opacity=".2"/>
+            <rect x="120" y="100" width="60" height="6" rx="3" fill="#ffffff" fill-opacity=".16"/>
+            <rect x="260" y="46" width="170" height="180" rx="10" fill="#0d0a18" stroke="#5b4bff" stroke-opacity=".6"/>
+            <path d="M280 190l38-62 34 38 30-52 44 84z" fill="#5b4bff" fill-opacity=".5"/>
+            <circle cx="382" cy="90" r="18" fill="#ff3860" fill-opacity=".8"/>
+          </svg>
+          <div class="tags"><span>反差大赛</span></div>
+          <span class="dur">01:32</span>
+        </div>
+        <div class="vcard-body">
+          <h3>《我妈以为我在练琴》</h3>
+          <p>前半段是正经练琴，后半段切进电子编曲。作者把两段音频做了频谱对照，解释了「听感反差」是怎么被设计出来的。</p>
+          <div><span class="chip chip-red"># 声音反差</span><span class="chip"># 编曲实验</span></div>
+          <div class="vcard-foot">
+            <span class="who"><span class="ava" style="background:#5b4bff">程</span>程工不加班</span>
+            <span class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.5-7-9a4 4 0 017-2.6A4 4 0 0119 11c0 4.5-7 9-7 9z"/></svg><i>1.1万</i></button>
+              <button class="icon-btn fav-btn" aria-label="收藏"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 专题企划 ===== -->
+<section class="topic-sec" id="topics" aria-labelledby="topicTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="topicTitle">专题企划<span>｜</span>四条正在更新中的内容线</h2>
+        <p>每个专题都由官方发布选题方向、更新节奏与入选标准，创作者可自主投稿，观众可投票决定下一期的重点条目。</p>
+      </div>
+      <span class="sec-note">专题 · 4 组 · 每组 3 条内容</span>
+    </div>
+
+    <div class="topic-grid">
+      <article class="topic reveal">
+        <div class="topic-top">
+          <h3>反差大赛第 7 季：反差点在哪里</h3>
+          <span class="status s-live">更新中</span>
+        </div>
+        <p>本季主题是「把反差点说清楚」：投稿需附 20 字说明，评审按创意、执行、真实感三项打分。每周三、周六各更新一期精选。</p>
+        <ol>
+          <li>《时间轴反差的 5 种做法》—— 剪辑方法拆解</li>
+          <li>《身份反差：同一件衣服的三种人设》—— 表演类样本</li>
+          <li>《声音反差：从练琴到编曲》—— 音频实验条目</li>
+        </ol>
+      </article>
+
+      <article class="topic reveal">
+        <div class="topic-top">
+          <h3>校园大赛：218 所高校的日常影像</h3>
+          <span class="status s-open">报名中</span>
+        </div>
+        <p>面向在校学生，鼓励以班级、社团为单位组队。选题包含日常记录、校园探索、宿舍改造与毕业季故事，需遵守未成年人保护与隐私规范。</p>
+        <ol>
+          <li>《宿舍熄灯前的十分钟》—— 生活切片样本</li>
+          <li>《天台风很大，我把台词念完了》—— 独白叙事</li>
+          <li>《食堂十二点：排队里的镜头语言》—— 构图练习</li>
+        </ol>
+      </article>
+
+      <article class="topic reveal">
+        <div class="topic-top">
+          <h3>双马尾内容季：元气与知识的错位感</h3>
+          <span class="status s-live">更新中</span>
+        </div>
+        <p>双马尾不只是造型，更是一种轻快表达。专题覆盖编发教程、双语日记、学习记录与手作内容，鼓励「外形轻盈、内容扎实」的反差。</p>
+        <ol>
+          <li>《三种日常扎法》—— 实用教程</li>
+          <li>《双马尾少女的双语日记》—— 知识科普</li>
+          <li>《双马尾手作：用旧布做发带》—— 手作 DIY</li>
+        </ol>
+      </article>
+
+      <article class="topic reveal">
+        <div class="topic-top">
+          <h3>创作幕后：一条片子的 14 次重拍</h3>
+          <span class="status s-soon">下期预告</span>
+        </div>
+        <p>把失败素材也放进来。专题邀请创作者公开分镜表、NG 片段与预算清单，让「怎么做出来的」和「做出来什么」同样重要。</p>
+        <ol>
+          <li>《分镜表怎么写才拍得出来》—— 流程方法</li>
+          <li>《手机也能拍出反差感》—— 设备与布光</li>
+          <li>《预算 200 元的一支片》—— 成本复盘</li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 作者矩阵：双列简介 ===== -->
+<section class="author-sec" id="authors" aria-labelledby="authorTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="authorTitle">创作者矩阵<span>｜</span>把反差大赛拍成方法的人</h2>
+        <p>六位长期在寸止大赛平台更新的创作者，覆盖剪辑、校园记录、双马尾教程、知识反差与音频实验。点开档案可查看简介与作品数。</p>
+      </div>
+      <span class="sec-note">创作者 · 双列简介 · 官方认证</span>
+    </div>
+
+    <div class="author-grid">
+      <article class="author reveal">
+        <div class="ava-lg" style="background:linear-gradient(135deg,#ff3860,#a13bff)">林</div>
+        <div class="author-info">
+          <h3>林照野 <small>反差大赛认证</small></h3>
+          <p>剪辑师出身，擅长用时间轴制造反差。他坚持每条片子保留原始素材与分镜表，认为「反差点可以被设计，但不能被伪造」。代表作为第 7 季入围作品《安静开场到高密度剪辑的 12 秒》，并长期在平台分享剪辑思路。</p>
+          <div class="author-stats"><span>作品 <b>86</b></span><span>粉丝 <b>12.4 万</b></span><span>擅长：剪辑 / 分镜</span></div>
+          <button class="author-more" data-author="林照野" data-bio="剪辑师，擅长时间轴反差与分镜设计，作品连续三季入围反差大赛，主讲平台剪辑课程第 2 期。">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author reveal">
+        <div class="ava-lg" style="background:linear-gradient(135deg,#5b4bff,#06d6a0)">顾</div>
+        <div class="author-info">
+          <h3>顾言不困 <small>校园大赛组</small></h3>
+          <p>大四学生，校园大赛的常驻创作者。他偏爱独白与长镜头，拍摄地点多在教室、天台与走廊。作品更新不快，但每条都保留完整的环境音，他认为「校园最好的质感就是没被处理过的声音」。</p>
+          <div class="author-stats"><span>作品 <b>34</b></span><span>粉丝 <b>5.8 万</b></span><span>擅长：叙事 / 独白</span></div>
+          <button class="author-more" data-author="顾言不困" data-bio="在校生创作者，专注校园独白叙事，代表作《天台风很大，我把台词念完了》，主张保留真实环境音。">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author reveal">
+        <div class="ava-lg" style="background:linear-gradient(135deg,#06d6a0,#ffc247)">柚</div>
+        <div class="author-info">
+          <h3>柚子双马尾 <small>双马尾内容季</small></h3>
+          <p>双马尾内容线的代表人物，内容跨度从编发教程到双语日记。她把口型拍得很近，方便观众跟读；也常在评论区回答学生提问。她的创作原则是「先有用，再好看」，因此视频节奏偏克制。</p>
+          <div class="author-stats"><span>作品 <b>112</b></span><span>粉丝 <b>18.6 万</b></span><span>擅长：教程 / 科普</span></div>
+          <button class="author-more" data-author="柚子双马尾" data-bio="双马尾内容季主理创作者，擅长编发教程与双语日记，强调「先有用，再好看」的内容顺序。">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author reveal">
+        <div class="ava-lg" style="background:linear-gradient(135deg,#ffc247,#ff3860)">周</div>
+        <div class="author-info">
+          <h3>周末不补觉 <small>校园大赛组</small></h3>
+          <p>宿舍生活的记录者，几乎不用脚本。他的方法是「先拍够三小时，再剪三分钟」，因此素材量惊人。作品里常见真实对话与笑声，也会记录食堂、洗衣房、图书馆闭馆广播这些细小场景。</p>
+          <div class="author-stats"><span>作品 <b>67</b></span><span>粉丝 <b>8.2 万</b></span><span>擅长：生活记录</span></div>
+          <button class="author-more" data-author="周末不补觉" data-bio="生活记录类创作者，擅长宿舍与校园日常，坚持「先拍够三小时，再剪三分钟」的取材方式。">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author reveal">
+        <div class="ava-lg" style="background:linear-gradient(135deg,#2a2d44,#5b4bff)">程</div>
+        <div class="author-info">
+          <h3>程工不加班 <small>知识反差</small></h3>
+          <p>工程师，白天写代码，晚上做视频。他的反差来自「温柔语调 + 硬核信息」，常把芯片、算法与工程流程讲成通俗故事。视频里数据表很多，但他会逐行标注重点，避免观众被信息量劝退。</p>
+          <div class="author-stats"><span>作品 <b>49</b></span><span>粉丝 <b>7.1 万</b></span><span>擅长：科普 / 数据</span></div>
+          <button class="author-more" data-author="程工不加班" data-bio="工程师兼知识区创作者，擅长以温柔语调讲解硬核工程内容，视频以数据标注清晰著称。">查看作者档案</button>
+        </div>
+      </article>
+
+      <article class="author reveal">
+        <div class="ava-lg" style="background:linear-gradient(135deg,#a13bff,#ff3860)">苏</div>
+        <div class="author-info">
+          <h3>苏打气泡 <small>反差大赛认证</small></h3>
+          <p>表演型创作者，擅长用一件衣服完成身份切换。她的视频通常只有十几秒，但过渡帧要拍几十遍。她也在平台开设「反差点练习」系列，把表演拆成呼吸、眼神与节奏三个可练的部分。</p>
+          <div class="author-stats"><span>作品 <b>58</b></span><span>粉丝 <b>9.6 万</b></span><span>擅长：表演 / 切换</span></div>
+          <button class="author-more" data-author="苏打气泡" data-bio="表演型创作者，擅长身份切换类反差短视频，开设「反差点练习」系列，强调可练习的表演方法。">查看作者档案</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 评论区：评分摘要 + 双列/引用 ===== -->
+<section class="comment-sec" id="comments" aria-labelledby="commentTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="commentTitle">观众口碑<span>｜</span>他们怎么评价这个社区</h2>
+        <p>来自站内评论、投稿反馈与线下活动回访，覆盖创作者、学生观众与合作伙伴三类视角，长短不一，保留原始语气。</p>
+      </div>
+      <span class="sec-note">评价 · 8 条 · 评分摘要</span>
+    </div>
+
+    <div class="score-band reveal">
+      <div class="score-big">
+        <b>4.8</b>
+        <span>综合口碑 / 5.0</span>
+      </div>
+      <div class="score-lines">
+        <div class="score-line"><span>内容品质</span><div class="bar"><i style="width:96%"></i></div><span>4.8</span></div>
+        <div class="score-line"><span>原创程度</span><div class="bar"><i style="width:94%"></i></div><span>4.7</span></div>
+        <div class="score-line"><span>社区氛围</span><div class="bar"><i style="width:92%"></i></div><span>4.6</span></div>
+        <div class="score-line"><span>赛事透明</span><div class="bar"><i style="width:98%"></i></div><span>4.9</span></div>
+      </div>
+    </div>
+
+    <div class="comment-grid">
+      <article class="cmt quote reveal">
+        <div class="cmt-top"><span class="ava" style="background:#ff3860">沈</span><b>沈屿</b><span>· 校园组参赛者</span><span class="stars">★★★★★</span></div>
+        <p>「第一次投稿就收到了三条具体修改建议，不是那种模板回复。评审说的是我第 41 秒的转场太快，后来重拍确实好了很多。」</p>
+        <div class="src">来源：第 7 季参赛者回访</div>
+      </article>
+
+      <article class="cmt reveal">
+        <div class="cmt-top"><span class="ava" style="background:#5b4bff">何</span><b>何一诺</b><span>· 观众</span><span class="stars">★★★★★</span></div>
+        <p>「本来是搜双马尾编发教程来的，结果看了一晚上反差大赛。这个站的内容密度挺高的，没有那种硬凑的段子，适合吃饭的时候看。」</p>
+        <div class="src">来源：站内评论</div>
+      </article>
+
+      <article class="cmt reveal">
+        <div class="cmt-top"><span class="ava" style="background:#06d6a0">许</span><b>许知夏</b><span>· 学生观众</span><span class="stars">★★★★☆</span></div>
+        <p>「校园大赛那几条特别有共鸣，宿舍熄灯那段我看了三遍。唯一的建议是希望能加个按学校筛选的功能，找同校的作品更方便。」</p>
+        <div class="src">来源：站内评论 · 功能建议</div>
+      </article>
+
+      <article class="cmt quote reveal">
+        <div class="cmt-top"><span class="ava" style="background:#ffc247;color:#3a2a00">陈</span><b>陈默</b><span>· 高校社团指导老师</span><span class="stars">★★★★★</span></div>
+        <p>「我们社团连续两季组织投稿，平台给了一份很清楚的隐私与未成年人保护规范，这点比很多同类比赛都专业。学生也知道边界在哪里。」</p>
+        <div class="src">来源：合作院校回访</div>
+      </article>
+
+      <article class="cmt reveal">
+        <div class="cmt-top"><span class="ava" style="background:#a13bff">罗</span><b>罗小野</b><span>· 新人创作者</span><span class="stars">★★★★☆</span></div>
+        <p>「剪辑课是真的有用，尤其是讲反差点延后那节。不过我设备比较差，希望以后能多一些手机拍摄的案例。」</p>
+        <div class="src">来源：创作者成长计划反馈</div>
+      </article>
+
+      <article class="cmt reveal">
+        <div class="cmt-top"><span class="ava" style="background:#2a2d44">方</span><b>方予</b><span>· 观众</span><span class="stars">★★★★★</span></div>
+        <p>「评论区挺友好的，看到有人认真讨论镜头语言而不是只发表情包，这点很难得。」</p>
+        <div class="src">来源：站内评论</div>
+      </article>
+
+      <article class="cmt reveal">
+        <div class="cmt-top"><span class="ava" style="background:#ff8fab">唐</span><b>唐梨</b><span>· 双马尾内容创作者</span><span class="stars">★★★★★</span></div>
+        <p>「投稿流程很清楚，授权说明也写得明白。作为出镜的人，我最在意的就是素材会不会被乱用，这里至少让我放心。」</p>
+        <div class="src">来源：双马尾内容季作者反馈</div>
+      </article>
+
+      <article class="cmt reveal">
+        <div class="cmt-top"><span class="ava" style="background:#0ea5a0">邵</span><b>邵北</b><span>· 品牌合作方</span><span class="stars">★★★★☆</span></div>
+        <p>「合作过一次校园企划，数据不算爆炸但用户很真实，评论里能看出他们真的在看在讨论。我们更看重这种长期口碑。」</p>
+        <div class="src">来源：品牌合作复盘</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 数据榜单 ===== -->
+<section class="rank-sec" id="rank" aria-labelledby="rankTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="rankTitle">数据榜单<span>｜</span>热度、新人、口碑三张榜</h2>
+        <p>榜单每周一更新，统计口径为站内播放、完播、收藏与评论加权。新人榜只统计入驻 90 天内的创作者，避免头部效应挤压。</p>
+      </div>
+      <span class="sec-note">榜单 · 3 张 · 每周一更新</span>
+    </div>
+
+    <div class="rank-grid">
+      <article class="rank-card reveal">
+        <h3><i></i>本周热度榜</h3>
+        <ul class="rank-list">
+          <li><span class="no">01</span><span class="t">安静开场到高密度剪辑的 12 秒</span><span class="val">32.6万</span></li>
+          <li><span class="no">02</span><span class="t">双马尾编发的三种日常扎法</span><span class="val">26.4万</span></li>
+          <li><span class="no">03</span><span class="t">宿舍熄灯前的十分钟</span><span class="val">18.2万</span></li>
+          <li><span class="no">04</span><span class="t">温柔的语调讲硬核知识</span><span class="val">14.7万</span></li>
+          <li><span class="no">05</span><span class="t">一条反差片的 14 次重拍</span><span class="val">11.9万</span></li>
+        </ul>
+      </article>
+
+      <article class="rank-card reveal">
+        <h3><i></i>新人创作者榜</h3>
+        <ul class="rank-list">
+          <li><span class="no">01</span><span class="t">顾言不困（入驻 41 天）</span><span class="val">5.8万粉</span></li>
+          <li><span class="no">02</span><span class="t">苏打气泡（入驻 63 天）</span><span class="val">4.2万粉</span></li>
+          <li><span class="no">03</span><span class="t">唐梨（入驻 28 天）</span><span class="val">3.1万粉</span></li>
+          <li><span class="no">04</span><span class="t">罗小野（入驻 75 天）</span><span class="val">2.4万粉</span></li>
+          <li><span class="no">05</span><span class="t">程工不加班（入驻 88 天）</span><span class="val">2.1万粉</span></li>
+        </ul>
+      </article>
+
+      <article class="rank-card reveal">
+        <h3><i></i>口碑榜 · 专题</h3>
+        <ul class="rank-list">
+          <li><span class="no">01</span><span class="t">校园大赛：日常影像</span><span class="val">4.9</span></li>
+          <li><span class="no">02</span><span class="t">反差大赛第 7 季</span><span class="val">4.8</span></li>
+          <li><span class="no">03</span><span class="t">双马尾内容季</span><span class="val">4.7</span></li>
+          <li><span class="no">04</span><span class="t">创作幕后专题</span><span class="val">4.6</span></li>
+          <li><span class="no">05</span><span class="t">创作者成长计划</span><span class="val">4.5</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 辅助区：企业动态 + 合作品牌 + FAQ + 投稿 ===== -->
+<section class="aux-sec" id="aux" aria-labelledby="auxTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2 id="auxTitle">企业动态<span>与</span>帮助中心</h2>
+        <p>官方发布、合作进展与常见问题集中在这里。若需要投稿、报名或反馈问题，也可以通过下方的入口直接提交。</p>
+      </div>
+      <span class="sec-note">辅助区 · 动态 4 条 · FAQ 6 条</span>
+    </div>
+
+    <div class="aux-grid">
+      <div class="panel reveal">
+        <div class="panel-title">
+          <h3>企业动态 · 官方发布</h3>
+          <span>持续更新</span>
+        </div>
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-dot"></span>
+            <div>
+              <h4>第 7 季反差大赛报名开启</h4>
+              <time>2026-11-20</time>
+              <p>投稿截止 12 月 18 日 24:00，本届新增「反差点说明」必填项，评审按创意、执行、真实感三项打分。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-dot" style="border-color:#5b4bff"></span>
+            <div>
+              <h4>双马尾内容季专题页上线</h4>
+              <time>2026-11-16</time>
+              <p>首批 46 条精品内容开放观看，覆盖编发教程、双语日记、手作 DIY 与学习记录四个方向。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-dot" style="border-color:#06d6a0"></span>
+            <div>
+              <h4>创作者成长计划第 3 期开放报名</h4>
+              <time>2026-11-09</time>
+              <p>提供剪辑课程、设备借用与流量扶持，面向入驻 90 天内的新人，限额 120 人。</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-dot" style="border-color:#ffc247"></span>
+            <div>
+              <h4>校园组隐私与反霸凌培训上线</h4>
+              <time>2026-10-28</time>
+              <p>面向所有校园大赛参赛者，必修课共 3 节，完成后方可提交涉及他人的素材。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel reveal">
+        <div class="panel-title">
+          <h3>合作品牌与伙伴</h3>
+          <span>共同维护内容生态</span>
+        </div>
+        <div class="partners">
+          <div class="partner"><i style="background:#ff3860">光</i>光影器材</div>
+          <div class="partner"><i style="background:#5b4bff">声</i>声学实验室</div>
+          <div class="partner"><i style="background:#06d6a0">校</i>高校社团联盟</div>
+          <div class="partner"><i style="background:#ffc247;color:#3a2a00">剪</i>剪辑工具</div>
+          <div class="partner"><i style="background:#a13bff">书</i>校园书店</div>
+          <div class="partner"><i style="background:#0ea5a0">文</i>文创市集</div>
+        </div>
+        <p style="font-size:13px;color:var(--muted);margin-top:16px">我们希望合作方与平台共享同一条底线：尊重创作者、尊重出镜者、尊重观众。合作申请请通过下方投稿入口备注「合作」。</p>
+      </div>
+    </div>
+
+    <div class="faq reveal" aria-label="常见问题">
+      <details>
+        <summary>问：寸止大赛的「反差点」到底怎么定义？</summary>
+        <p>答：反差点是观众产生预期与结果之间落差的那一瞬间。平台要求创作者在投稿时用 20 字以内说明反差点落在哪，例如时间轴、身份、声音或场景。评审会核对原始素材，确认落差是设计出来的，而不是靠后期特效硬拗。</p>
+      </details>
+      <details>
+        <summary>问：校园大赛可以个人报名吗？需要学校证明吗？</summary>
+        <p>答：可以个人报名，也可以以班级、社团为单位组队。个人报名需提供在读信息用于核对；组队报名由队长提交成员名单。我们不要求学校盖章证明，但涉及校园场景拍摄时，需遵守校方规定并获得必要许可。</p>
+      </details>
+      <details>
+        <summary>问：双马尾内容会不会有外形刻板印象的问题？</summary>
+        <p>答：我们把它理解为一种表达风格，而不是外形标准。专题里既有编发教程，也有知识科普与手作内容，核心是「外形轻盈、内容扎实」。平台明确禁止以外形评判他人的评论，违规会被处理。</p>
+      </details>
+      <details>
+        <summary>问：投稿的视频画质有要求吗？手机拍的能过吗？</summary>
+        <p>答：入库标准是 1080P 及以上，手机拍摄完全可以，前提是画面稳定、声音清楚。我们更看重内容完成度，而不是设备规格。每季都有手机拍摄的作品进入精选。</p>
+      </details>
+      <details>
+        <summary>问：评审结果在哪里公示？对结果有异议怎么办？</summary>
+        <p>答：每季结束后 7 个工作日内在官方网站公示全部入围名单与评分维度。对结果有异议可以在 5 个工作日内通过申诉入口提交材料，平台会在 3 个工作日内回复处理意见。</p>
+      </details>
+      <details>
+        <summary>问：我可以转载站内视频到其他平台吗？</summary>
+        <p>答：站内内容均为原创或已获授权，版权归创作者与平台共有。转载需获得书面授权并注明来源，禁止二次剪辑、去水印与商用。发现未授权转载，可通过反馈入口举报。</p>
+      </details>
+      <details>
+        <summary>问：未成年人能参加比赛吗？</summary>
+        <p>答：可以，但需监护人同意并完成平台提供的保护培训。涉及未成年人出镜的内容会做额外审核，必要时要求打码处理。我们坚持「保护优先于流量」这条原则。</p>
+      </details>
+    </div>
+
+    <div class="cta-band reveal">
+      <div>
+        <h3>把你的反差点拍出来</h3>
+        <p>反差大赛、校园大赛与双马尾内容季长期开放投稿。上传作品、报名参赛、参加挑战或申请合作，都可以从这里开始。</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn btn-primary" id="ctaSubmit">投稿 / 报名</button>
+        <button class="btn btn-ghost" id="ctaShare">分享本页</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#ff4d6d"/></svg>
+          </span>
+          <span class="logo-txt">
+            <strong>寸止大赛</strong>
+            <small>OFFICIAL VIDEO</small>
+          </span>
+        </div>
+        <p>寸止大赛官方网站 · 原创视频内容平台。围绕反差大赛、校园大赛与双马尾内容线，为创作者提供报名、上传、投票与成长支持，为观众提供正版、高清、值得信赖的精品内容。企业持续运营中。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容线</h4>
+        <a href="#videos">反差大赛</a>
+        <a href="#videos">校园大赛</a>
+        <a href="#topics">双马尾内容季</a>
+        <a href="#topics">创作幕后</a>
+      </div>
+      <div class="foot-col">
+        <h4>平台</h4>
+        <a href="#analysis">品牌解析</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#rank">数据榜单</a>
+        <a href="#aux">企业动态</a>
+      </div>
+      <div class="foot-col">
+        <h4>参与</h4>
+        <a href="#aux">投稿入口</a>
+        <a href="#aux">报名与挑战</a>
+        <a href="#aux">合作联系</a>
+        <a href="#aux">帮助中心</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 寸止大赛官方网站 · 版权所有 · 持续运营中</span>
+      <div class="fl">
+        <span>备案号：京 ICP 备 2026000000 号</span>
+        <a href="#aux">隐私与未成年人保护</a>
+        <a href="#aux">举报与申诉</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 浮层 / Toast ===== -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" aria-label="回到顶部">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿 / 报名</h3>
+    <p class="m-sub" id="modalSub">填写基本信息即可进入初选，我们会在 3 个工作日内回复。</p>
+    <div id="modalBody">
+      <div class="field"><label for="fName">创作者昵称</label><input id="fName" type="text" placeholder="例如：林照野"></div>
+      <div class="field"><label for="fType">参与内容线</label>
+        <select id="fType">
+          <option>反差大赛（第 7 季）</option>
+          <option>校园大赛</option>
+          <option>双马尾内容季</option>
+          <option>创作幕后 / 合作</option>
+        </select>
+      </div>
+      <div class="field"><label for="fLink">作品或报名说明</label><textarea id="fLink" rows="3" placeholder="简述反差点、时长与拍摄设备"></textarea></div>
+      <div class="field"><label for="fMail">联系邮箱</label><input id="fMail" type="email" placeholder="用于接收评审反馈"></div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 公告条收起 */
+  var annClose = document.getElementById('announceClose');
+  var annBar = document.getElementById('announceBar');
+  if(annClose){
+    annClose.addEventListener('click', function(){
+      annBar.style.display = 'none';
+      document.documentElement.style.setProperty('--header-h','72px');
+      toast('公告已收起，仍可在企业动态中查看');
+    });
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var pool = [
+    {t:'反差大赛第 7 季报名', h:'#topics'},
+    {t:'双马尾编发的三种日常扎法', h:'#videos'},
+    {t:'宿舍熄灯前的十分钟（校园大赛）', h:'#focus'},
+    {t:'创作者成长计划第 3 期', h:'#aux'},
+    {t:'时间轴反差的 5 种做法', h:'#topics'},
+    {t:'榜单：本周热度与新作者', h:'#rank'}
+  ];
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchHint.innerHTML = '<p>试试搜索：反差大赛 / 双马尾 / 校园</p>';
+      searchHint.classList.add('show');
+      return;
+    }
+    var hit = pool.filter(function(it){ return it.t.indexOf(q) > -1; });
+    if(hit.length === 0){
+      hit = pool.slice(0,3);
+      searchHint.innerHTML = '<p>未直接命中「' + q.replace(/[<>&]/g,'') + '」，为你推荐：</p>' +
+        hit.map(function(it){ return '<a href="'+it.h+'">'+it.t+'</a>'; }).join('');
+    }else{
+      searchHint.innerHTML = '<p>找到 ' + hit.length + ' 条相关内容</p>' +
+        hit.map(function(it){ return '<a href="'+it.h+'">'+it.t+'</a>'; }).join('');
+    }
+    searchHint.classList.add('show');
+    toast('已为你筛选相关精品内容');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  searchInput.addEventListener('input', function(){ if(!searchInput.value) searchHint.classList.remove('show'); });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('#searchBox')) searchHint.classList.remove('show');
+  });
+
+  /* 视频筛选 */
+  var toolbar = document.getElementById('videoToolbar');
+  toolbar.addEventListener('click', function(e){
+    var b = e.target.closest('.filter-btn');
+    if(!b) return;
+    toolbar.querySelectorAll('.filter-btn').forEach(function(x){ x.classList.remove('active'); });
+    b.classList.add('active');
+    var f = b.getAttribute('data-filter');
+    document.querySelectorAll('#videoGrid .vcard').forEach(function(card){
+      var ok = (f === 'all') || (card.getAttribute('data-tag') === f);
+      card.style.display = ok ? '' : 'none';
+    });
+    toast('已筛选：' + b.textContent);
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var n = like.querySelector('i');
+      var txt = n.textContent.trim();
+      var base = parseFloat(txt.replace(/[^\d.]/g,'')) || 0;
+      var unit = txt.indexOf('万') > -1 ? '万' : '';
+      if(like.classList.toggle('on')){
+        base = base + (unit ? 0.1 : 1);
+        toast('已点赞，感谢支持原创内容');
+      }else{
+        base = Math.max(0, base - (unit ? 0.1 : 1));
+        toast('已取消点赞');
+      }
+      n.textContent = (unit ? base.toFixed(1) : Math.round(base)) + unit;
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      toast(on ? '已加入收藏，可在个人页查看' : '已取消收藏');
+    }
+  });
+
+  /* 作者档案弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalSub = document.getElementById('modalSub');
+  var modalBody = document.getElementById('modalBody');
+  var defaultBody = modalBody ? modalBody.innerHTML : '';
+
+  function openModal(title, sub, html){
+    modalTitle.textContent = title;
+    modalSub.textContent = sub;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    document.body.style.overflow = '';
+    modalBody.innerHTML = defaultBody;
+    modalTitle.textContent = '投稿 / 报名';
+    modalSub.textContent = '填写基本信息即可进入初选，我们会在 3 个工作日内回复。';
+  }
+
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('.author-more');
+    if(a){
+      var name = a.getAttribute('data-author');
+      var bio = a.getAttribute('data-bio');
+      openModal(name + ' · 作者档案', '官方认证创作者 · 寸止大赛内容生态',
+        '<p style="font-size:14px;line-height:1.85;color:#3a3d52">' + bio + '</p>' +
+        '<p style="font-size:13px;color:#5d6178;margin-top:12px">擅长领域、作品数据与代表内容以站内主页为准。如需合作，请在投稿入口备注「合作」。</p>');
+      return;
+    }
+    if(e.target.closest('#heroSubmit') || e.target.closest('#submitTop') || e.target.closest('#ctaSubmit')){
+      openModal('投稿 / 报名', '填写基本信息即可进入初选，我们会在 3 个工作日内回复。', defaultBody);
+      return;
+    }
+    if(e.target.closest('#heroShare') || e.target.closest('#ctaShare')){
+      sharePage();
+      return;
+    }
+    if(e.target.closest('#modalCancel') || e.target === modal){
+      closeModal();
+      return;
+    }
+    if(e.target.closest('#modalOk')){
+      var nm = document.getElementById('fName');
+      if(nm && !nm.value.trim()){
+        toast('请先填写创作者昵称');
+        nm.focus();
+        return;
+      }
+      closeModal();
+      toast('已提交，评审反馈将在 3 个工作日内发送');
+      return;
+    }
+  });
+
+  function sharePage(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给同好');
+      }).catch(function(){
+        toast('分享地址：' + url);
+      });
+    }else{
+      toast('分享地址：' + url);
+    }
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('[data-count]');
+  function animate(el){
+    var target = parseInt(el.getAttribute('data-count'),10);
+    var dur = 1200, start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased).toLocaleString('zh-CN');
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animate(en.target); cio.unobserve(en.target); }
+      });
+    }, {threshold:.4});
+    counters.forEach(function(c){ cio.observe(c); });
+  }else{
+    counters.forEach(function(c){ c.textContent = parseInt(c.getAttribute('data-count'),10).toLocaleString('zh-CN'); });
+  }
+
+  /* 滚动显现 + 回到顶部 */
+  var reveals = document.querySelectorAll('.reveal');
+  var toTop = document.getElementById('toTop');
+  if('IntersectionObserver' in window){
+    var rio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); rio.unobserve(en.target); }
+      });
+    }, {threshold:.08, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(r){ rio.observe(r); });
+  }else{
+    reveals.forEach(function(r){ r.classList.add('in'); });
+  }
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 560) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
